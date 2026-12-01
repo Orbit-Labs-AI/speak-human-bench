@@ -1,0 +1,12 @@
+// markdownlint-cli2 scope: the seven prompt files keep the exact text used in the test (README: 提示词正文一字未改), so they are not linted as documents.
+{
+  "ignores": [
+    "additive-detail.md",
+    "anti-slop.md",
+    "banned-words-zh.md",
+    "grammar-completion.md",
+    "humanizer.md",
+    "ste100-en.md",
+    "ste100-zh.md"
+  ]
+}

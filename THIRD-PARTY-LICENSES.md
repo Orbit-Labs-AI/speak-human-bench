@@ -4,7 +4,7 @@ anti-slop、banned-words-zh 和 humanizer 改编自下面四个 MIT 许可的仓
 
 ## FeedHive/ai-slop-detector
 
-https://github.com/FeedHive/ai-slop-detector
+<https://github.com/FeedHive/ai-slop-detector>
 
 ```text
 MIT License
@@ -32,7 +32,7 @@ SOFTWARE.
 
 ## hardikpandya/stop-slop
 
-https://github.com/hardikpandya/stop-slop
+<https://github.com/hardikpandya/stop-slop>
 
 ```text
 MIT License
@@ -60,7 +60,7 @@ SOFTWARE.
 
 ## op7418/Humanizer-zh
 
-https://github.com/op7418/Humanizer-zh
+<https://github.com/op7418/Humanizer-zh>
 
 ```text
 MIT License
@@ -88,7 +88,7 @@ SOFTWARE.
 
 ## blader/humanizer
 
-https://github.com/blader/humanizer
+<https://github.com/blader/humanizer>
 
 ```text
 MIT License
